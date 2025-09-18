@@ -1,0 +1,161 @@
+.user-card {
+  background: #fff;
+  border: 1px solid #ebebeb;
+  border-radius: 0.5rem;
+  width: 24%; 
+  margin: 0 0 1rem 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-shadow: 0 1px 6px rgba(60, 60, 60, 0.07);
+  transition: width 0.3s;
+  min-width: 220px; 
+}
+
+
+.user-avatar-container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  background-color: #d3d3d3;
+  
+}
+
+.avatar {
+  width: 32%;
+  max-width: 8rem;
+  aspect-ratio: 1 / 1;
+  border-radius: 0.5rem;
+  object-fit: contain;
+  background: #f4f4f4;
+
+}
+
+
+.user-detail {
+  width: 90%;
+  margin: 1.5rem 0 0 0;
+  text-align: left;
+}
+
+.user-name {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 0.7rem;
+  letter-spacing: 0.01em;
+}
+
+.user-row {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #434343;
+  font-size: 0.90rem;
+  margin-bottom: 0.3rem;
+  word-break: break-all;
+}
+
+.icon {
+  color: #888;
+  font-size: 1rem;
+}
+
+.user-row a {
+  color: #4a82ff;
+  text-decoration: none;
+  font-size: inherit;
+}
+
+.user-row a:hover {
+  text-decoration: underline;
+}
+
+.user-actions {
+  display: flex;
+  border-top: 1px solid #f0f0f0;
+  width: 100%;
+  background: #fcfcfc;
+  height: 3rem;
+  align-items: center;
+  justify-content: space-evenly;
+  margin-top: 1rem;
+}
+
+.icon-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  width: 2.1rem;
+  height: 2.1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #929292;
+  font-size: 1.27rem;
+  transition: color 0.18s;
+}
+
+.icon-btn.fav,
+.icon-btn:hover {
+  color: #e25555;
+}
+
+.icon-btn1 {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  width: 2.1rem;
+  height: 2.1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #929292; 
+  font-size: 1.27rem;
+  transition: color 0.3s;
+  border-radius: 4px;
+}
+
+.icon-btn1.fav {
+  color: red; 
+}
+
+.icon-btn1:hover {
+  color: rgba(255, 0, 0, 0.7);
+}
+
+
+
+
+
+
+@media (max-width: 1300px) {
+  .user-card {
+    width: 23%;
+      
+  }
+}
+
+@media (max-width: 950px) {
+  .user-card {
+    width: 31%;
+      
+  }
+}
+
+
+@media (max-width: 750px) {
+  .user-card {
+    width: 48%; 
+  }
+}
+
+
+
+
+
+@media (max-width: 550px) {
+  .user-card {
+    width: 98%; 
+    margin: 0 auto 1rem auto;
+  }
+}
